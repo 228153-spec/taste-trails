@@ -9,7 +9,7 @@ plugins {
 
 android {
     namespace = "com.aqilah.ssw3401_lab"
-    compileSdk = flutter.compileSdkVersion
+    compileSdk = 37
     ndkVersion = flutter.ndkVersion
 
     compileOptions {
