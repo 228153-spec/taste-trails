@@ -319,7 +319,7 @@ class _HomePageState extends State<HomePage> {
                         fontSize: 26,
                         fontWeight: FontWeight.bold,
                         color: Colors.white)),
-                Text('Leave a trail of every tasty stop',
+                Text('Snap it. Pin it. Remember it.',
                     style: TextStyle(color: Colors.white70)),
               ],
             ),
