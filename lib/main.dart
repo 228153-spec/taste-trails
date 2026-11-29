@@ -320,7 +320,7 @@ class _HomePageState extends State<HomePage> {
                         fontSize: 26,
                         fontWeight: FontWeight.bold,
                         color: Colors.white)),
-                Text('Snap it. Pin it. Remember it.',
+                Text('Your tasty journey,mapped !,
                     style: TextStyle(color: Colors.white70)),
               ],
             ),
