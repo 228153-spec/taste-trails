@@ -32,6 +32,13 @@ jobs:
       - name: Build release APK
         run: flutter build apk --release
 
+      - name: Save APK as GitHub artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: app-release-apk
+          path: build/app/outputs/flutter-apk/app-release.apk
+          retention-days: 7
+
       - name: Distribute to Firebase App Distribution
         uses: wzieba/Firebase-Distribution-Github-Action@v1
         with:
