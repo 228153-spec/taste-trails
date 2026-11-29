@@ -237,7 +237,8 @@ class _HomePageState extends State<HomePage> {
 
   // ───────── Cloud sync (Firestore) ─────────
   Future<void> _syncPending() async {
-    for (final m in _memories.where((m) => !m.synced)) {
+    final pending = _memories.where((m) => !m.synced).toList();
+    for (final m in pending) {
       try {
         await FirebaseFirestore.instance
             .collection('tastetrail')
